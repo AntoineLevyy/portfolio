@@ -6,6 +6,7 @@ import SiteNav from './components/SiteNav';
 import Hero from './components/Hero';
 import About from './components/About';
 import Work from './components/Work';
+import Contact from './components/Contact';
 import './App.css';
 
 function App() {
@@ -26,8 +27,9 @@ function App() {
           onSelectCity={select}
           reducedMotion={reducedMotion}
         />
-        <About reducedMotion={reducedMotion} />
+        <About />
         <Work />
+        <Contact />
       </main>
     </div>
   );

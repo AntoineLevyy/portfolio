@@ -9,10 +9,10 @@ function SiteNav({ onDark }) {
       <nav aria-label="Primary">
         <ul className="site-nav-links">
           <li>
-            <a href="#work">Work</a>
+            <a href="#about">About</a>
           </li>
           <li>
-            <a href="#about">About</a>
+            <a href="#work">Work</a>
           </li>
           <li>
             <a href={`mailto:${contactEmail}`}>Contact</a>

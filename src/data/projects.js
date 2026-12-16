@@ -10,6 +10,7 @@
  * @property {string} learning
  * @property {string} href
  * @property {string} [theme]
+ * @property {string} [linkLabel]
  * @property {string[]} [placeholderFields]
  */
 
@@ -29,19 +30,6 @@ export const currentProjects = [
     theme: 'alma',
   },
   {
-    id: 'neon-blue',
-    number: '02',
-    title: 'Neon Blue',
-    role: 'Founding GTM',
-    category: 'AI Agents',
-    description: 'Go-to-market for an AI agents company.',
-    achievement: 'Replace with achievement',
-    learning: 'Replace with learning',
-    href: 'https://www.neonblue.ai/',
-    theme: 'neon',
-    placeholderFields: ['achievement', 'learning'],
-  },
-  {
     id: 'chronically-online',
     number: '03',
     title: 'The Chronically Online Experience',
@@ -59,6 +47,18 @@ export const currentProjects = [
 
 /** @type {Project[]} */
 export const archiveProjects = [
+  {
+    id: 'neon-blue',
+    number: '00',
+    title: 'Neon Blue',
+    role: 'Founding GTM',
+    category: 'AI Agents',
+    description: 'Go-to-market for an AI agents company.',
+    achievement: 'First non-technical hire. Set up GTM strategy and ran it with the founders through two product pivots.',
+    learning: 'Replace with learning',
+    href: 'https://www.neonblue.ai/',
+    placeholderFields: ['learning'],
+  },
   {
     id: 'adsperform',
     number: '01',
@@ -82,7 +82,22 @@ export const archiveProjects = [
     achievement: 'Incredible design partners. $250K raised with Entrepreneurs First',
     learning: 'Replace with learning',
     href: 'https://www.youtube.com/watch?v=J-cL8V05wlE',
+    linkLabel: 'Watch the Demo Day pitch',
     placeholderFields: ['category', 'learning'],
+  },
+  {
+    id: 'publicis',
+    number: '00',
+    title: 'Publicis Media',
+    role: 'Product Manager',
+    category: 'Enterprise products',
+    description:
+      'Led 0-to-1 digital products for Fortune 500 clients across social, SEO automation, paid search and insights.',
+    achievement: '$20M+ in incremental revenue. Grew a portfolio of 10 products as the team went from 6 to 25.',
+    learning: 'Replace with learning',
+    href: 'https://www.publicisgroupe.com/',
+    linkLabel: 'publicisgroupe.com',
+    placeholderFields: ['learning'],
   },
   {
     id: 'others',
@@ -95,6 +110,7 @@ export const archiveProjects = [
     achievement: 'Replace with achievement',
     learning: 'Replace with learning',
     href: 'https://factory-command-center-v4.vercel.app/',
+    linkLabel: 'See the experiments',
     placeholderFields: ['achievement', 'learning'],
   },
 ];

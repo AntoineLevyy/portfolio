@@ -7,12 +7,14 @@
  * @property {string} positionDesktop
  * @property {string} positionMobile
  * @property {string} label
+ * @property {string} avatarAlt
  */
 
 /** @type {City[]} */
 export const cities = [
   {
     id: 'paris',
+    avatarAlt: 'Illustrated Antoine in a beret, Paris',
     name: 'Paris',
     webp: '/images/cities/paris.webp',
     jpg: '/images/cities/paris.jpg',
@@ -22,6 +24,7 @@ export const cities = [
   },
   {
     id: 'royal-holloway',
+    avatarAlt: 'Illustrated Antoine in a university scarf with books, Royal Holloway',
     name: 'Royal Holloway',
     webp: '/images/cities/royal-holloway.webp',
     jpg: '/images/cities/royal-holloway.jpg',
@@ -31,6 +34,7 @@ export const cities = [
   },
   {
     id: 'london',
+    avatarAlt: 'Illustrated Antoine with an umbrella and a coffee, London',
     name: 'London',
     webp: '/images/cities/london.webp',
     jpg: '/images/cities/london.jpg',
@@ -40,6 +44,7 @@ export const cities = [
   },
   {
     id: 'san-francisco',
+    avatarAlt: 'Illustrated Antoine coding on a laptop at night, San Francisco',
     name: 'San Francisco',
     webp: '/images/cities/san-francisco.webp',
     jpg: '/images/cities/san-francisco.jpg',
